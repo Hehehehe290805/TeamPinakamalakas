@@ -245,8 +245,8 @@ export const useGameState = () => {
             applesCollected: newApplesCollected,
           });
           
-          // Check win condition (10 apples max)
-          if (stateWithPowerUp.applesCollected >= 10) {
+          // Check win condition (1000 apples max)
+          if (stateWithPowerUp.applesCollected >= 1000) {
             return {
               ...stateWithPowerUp,
               maxLength: Math.max(current.maxLength, stateWithPowerUp.snake.length),
@@ -261,8 +261,8 @@ export const useGameState = () => {
           };
         }
         
-        // Check win condition (10 apples max)
-        if (newApplesCollected >= 10) {
+        // Check win condition (1000 apples max)
+        if (newApplesCollected >= 1000) {
           return {
             ...current,
             snake: newSnake,
